@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Ruta Cañetina · Tu guía en Cañete y el lago Lanalhue</title>
+<meta name="description" content="La Ruta Cañetina: tu guía en Cañete, el lago Lanalhue y Contulmo. Atractivos, gastronomía, cabañas, campings y experiencias con contacto directo, mapa y rutas.">
+<meta name="theme-color" content="#12301f">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rutacanetina.cl/">
+<meta property="og:title" content="La Ruta Cañetina · Tu guía en Cañete">
+<meta property="og:description" content="Atractivos, gastronomía, cabañas, campings y experiencias de Cañete, el lago Lanalhue y Contulmo.">
+<meta property="og:image" content="https://rutacanetina.cl/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rutacanetina.cl/">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+SC:wght@700;800&family=Alegreya:wght@700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Paleta del logo: verde bosque, crema, oliva de la cinta, madera, lago */
+:root{color-scheme:light dark;--forest:#12301f;--green:#1f4a30;--cream:#f3ead3;--olive:#6b7a22;--wood:#7b4a24;--lakec:#3d7192;--sun:#e0b04a;--bg:light-dark(#f6f1e4,#0c1d13);--card:light-dark(#fffdf7,#142a1c);--ink:light-dark(#1a2a1f,#eee6d0);--mut:light-dark(#5a6656,#aab39c);--line:light-dark(#e2d9c2,#25402e);--soft:light-dark(#ece4cf,#1b3524);--acc:light-dark(#1f4a30,#c9d98a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;font-weight:800}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 16px}
+.view{display:none}.view.on{display:block}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:9px 14px;min-height:44px;white-space:nowrap;font-weight:600;font-size:15px}
+.chip[aria-pressed=true]{background:var(--green);border-color:var(--green);color:var(--cream)}
+.btn{border:0;border-radius:12px;padding:11px 16px;min-height:44px;font-weight:700;background:var(--green);color:var(--cream);text-decoration:none;display:inline-grid;place-items:center}
+.btn.alt{background:var(--soft);color:var(--ink)}
+.btn.olive{background:var(--olive);color:#fff}
+.small{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--forest);color:var(--cream);position:relative;overflow:hidden}
+.top::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(180deg,transparent,rgba(61,113,146,.28));pointer-events:none}
+.top .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center;padding-block:28px 34px;position:relative;z-index:1}
+.logo{width:100%;max-width:300px;aspect-ratio:1;display:block;filter:drop-shadow(0 10px 30px rgba(0,0,0,.45))}
+.kick{font-family:"Alegreya SC",Georgia,serif;font-weight:700;color:#c9d98a;font-size:18px;margin-bottom:6px}
+.top h1{font-size:clamp(34px,5.4vw,52px)}
+.top p{color:#d9d2bb;max-width:48ch;margin:12px 0 18px}
+.search{display:flex;background:var(--cream);border-radius:14px;padding:4px;max-width:500px}
+.search input{flex:1;border:0;background:none;padding:10px 12px;font-size:16px;color:#1a2a1f;outline:none}
+.search button{border:0;background:var(--olive);color:#fff;border-radius:10px;padding:0 18px;font-weight:700;min-height:44px}
+.nums{display:flex;gap:22px;flex-wrap:wrap;margin-top:20px}
+.nums div{font-size:13px;color:#cfc8ae}
+.nums b{display:block;font-family:Alegreya;font-size:30px;color:var(--cream);line-height:1}
+@media(max-width:720px){.top .wrap{grid-template-columns:1fr;gap:16px;justify-items:center;text-align:center}.logo{max-width:230px}.search{margin:0 auto}.nums{justify-content:center}.top p{margin-inline:auto}}
+</style>
+<header class="top">
+ <div class="wrap">
+  <img class="logo" src="logo.webp" alt="Logo La Ruta Cañetina, tu guía en Cañete">
+  <div>
+   <div class="kick">Tu guía en Cañete</div>
+   <h1>Cañete, el Lanalhue y Contulmo en un solo recorrido</h1>
+   <p>Atractivos, sabores locales, cabañas, campings y experiencias. Encuentra, contacta directo y arma tu ruta.</p>
+   <form class="search" id="sform"><input id="q" type="search" placeholder="Busca: kayak, museo, camping…" aria-label="Buscar lugares"><button>Buscar</button></form>
+   <div class="nums" id="nums"></div>
+  </div>
+ </div>
+</header>
+
+<style>
+nav.tabs{position:fixed;inset:auto 0 0 0;z-index:20;background:var(--forest);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -4px 20px rgba(0,0,0,.18)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 4px 10px;text-decoration:none;color:#b7b39c;font-size:12px;font-weight:600;position:relative}
+nav.tabs a svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.tabs a[aria-current=page]{color:var(--cream)}
+nav.tabs a[aria-current=page]::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--sun)}
+nav.tabs .badge{position:absolute;top:5px;left:calc(50% + 6px);background:var(--sun);color:#12301f;border-radius:99px;font-size:11px;font-weight:800;padding:0 6px;line-height:17px}
+nav.tabs .badge:empty{display:none}
+</style>
+<nav class="tabs" aria-label="Secciones">
+ <a href="#inicio"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+ <a href="#explorar"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg>Explorar</a>
+ <a href="#mapa"><svg viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</a>
+ <a href="#mi-ruta"><svg viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg>Mi ruta<span class="badge" id="rbadge"></span></a>
+ <a href="#negocios"><svg viewBox="0 0 24 24"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9h16v2a3 3 0 0 1-5.3 2 3 3 0 0 1-5.4 0A3 3 0 0 1 4 11z"/><path d="M5 13v7h14v-7"/></svg>Negocios</a>
+</nav>
+
+<style>
+.sec{padding-block:26px 8px}
+.sec h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:6px}
+.cats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 10px;text-align:center;font-weight:700;font-size:15px}
+.cat i{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;margin:0 auto 8px;border:2px solid var(--cream);box-shadow:0 0 0 2px var(--line)}
+.cat i svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cat span{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+@media(max-width:600px){.cats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.rcard .band{padding:16px;color:var(--cream)}
+.rcard .band b{font-family:Alegreya;font-size:22px;display:block;line-height:1.1}
+.rcard .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.rcard ol{margin:0;padding-left:20px;font-size:15px}
+.rcard .btn{margin-top:auto}
+@media(max-width:820px){.routes{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+.place{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.place .ph{height:110px;position:relative;display:block}
+.place .ph svg,.ph img{width:100%;height:100%;display:block}
+.ph img{object-fit:cover;background:var(--soft)}
+.ph img.logo-img,.gal img.logo-img{object-fit:contain;background:#0a0a0a}
+.place .ph{height:150px}
+.place .tag{position:absolute;left:10px;top:10px;background:var(--cream);color:#1a2a1f;border-radius:99px;padding:3px 10px;font-size:12px;font-weight:700}
+.place .fav{position:absolute;right:8px;top:6px;width:44px;height:44px;border:0;background:none;display:grid;place-items:center}
+.place .fav svg{width:26px;height:26px;stroke:#fff;stroke-width:2;fill:rgba(0,0,0,.25)}
+.place .fav[aria-pressed=true] svg{fill:var(--sun);stroke:#fff}
+.place .in{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}
+.place h3{font-size:19px}
+.place .meta{font-size:13px;color:var(--mut)}
+.place .ex{font-size:12px;color:var(--acc);font-weight:600}
+.open{all:unset;cursor:pointer;display:flex;flex-direction:column;flex:1}
+.open:focus-visible{outline:3px solid var(--sun)}
+</style>
+<main>
+<section class="view" id="v-inicio">
+ <div class="wrap sec">
+  <h2>¿Qué quieres hacer hoy?</h2>
+  <div class="cats" id="cats"></div>
+ </div>
+ <div class="wrap sec">
+  <h2>Rutas sugeridas</h2>
+  <p class="small">Cárgalas en “Mi ruta” y ajústalas a tu gusto.</p>
+  <div class="routes" id="routes"></div>
+ </div>
+ <div class="wrap sec">
+  <h2>Imperdibles de la zona</h2>
+  <div class="grid" id="feat"></div>
+ </div>
+</section>
+
+<style>
+.bar{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.ftools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.ftools input,.ftools select{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;min-height:44px;font-size:16px}
+.ftools input{flex:1 1 220px}
+.empty{padding:30px;text-align:center;color:var(--mut);background:var(--card);border-radius:18px;border:1px dashed var(--line);margin-top:14px}
+</style>
+<section class="view" id="v-explorar">
+ <div class="wrap sec">
+  <h2>Explorar</h2>
+  <div class="ftools">
+   <input id="eq" type="search" placeholder="Buscar por nombre, sector o servicio" aria-label="Buscar">
+   <select id="esort" aria-label="Ordenar"><option value="dist">Más cerca de Cañete</option><option value="az">A–Z</option><option value="cat">Por categoría</option></select>
+   <button class="chip" id="onlyfav" aria-pressed="false">Solo favoritos</button>
+  </div>
+  <div class="bar" id="ebar"></div>
+  <p class="small" id="ecount"></p>
+  <div class="grid" id="elist"></div>
+ </div>
+</section>
+
+<style>
+.maplay{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;margin-top:8px}
+.mapbox{background:light-dark(#e8e6cf,#10241a);border-radius:20px;border:1px solid var(--line);overflow:hidden;position:relative}
+#map{width:100%;height:auto;display:block}
+#map .pin{cursor:pointer}
+#map .pin:focus{outline:none}
+#map .pin:focus circle,#map .pin.sel circle{stroke:var(--sun);stroke-width:3}
+.mlist{display:flex;flex-direction:column;gap:8px;max-height:620px;overflow:auto}
+.mitem{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-align:left;min-height:56px}
+.mitem.sel{border-color:var(--sun)}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}
+.mitem b{display:block;font-size:15px}
+.mitem span{font-size:13px;color:var(--mut)}
+@media(max-width:820px){.maplay{grid-template-columns:1fr}.mlist{max-height:none}}
+</style>
+<section class="view" id="v-mapa">
+ <div class="wrap sec">
+  <h2>Mapa de la zona</h2>
+  <p class="small">Mapa esquemático. Toca un punto para ver el detalle; “Cómo llegar” abre la navegación real.</p>
+  <div class="bar" id="zbar"></div>
+  <div class="bar" id="mbar" style="padding-top:0"></div>
+  <div class="maplay">
+   <div class="mapbox"><svg id="map" role="img" aria-label="Mapa esquemático de Cañete, el lago Lanalhue, Contulmo y alrededores con los lugares del directorio"></svg></div>
+   <div class="mlist" id="mlist"></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.rlay{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;margin-top:14px;align-items:start}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stat{background:var(--forest);color:var(--cream);border-radius:16px;padding:14px}
+.stat b{font-family:Alegreya;font-size:clamp(26px,4vw,36px);display:block;line-height:1.05}
+.stat span{font-size:13px;color:#cfc8ae}
+.stop{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 10px 10px 12px;margin-top:8px}
+.stop .n{width:34px;height:34px;border-radius:50%;background:var(--olive);color:#fff;display:grid;place-items:center;font-weight:800}
+.stop b{display:block}
+.stop span{font-size:13px;color:var(--mut)}
+.leg{font-size:13px;color:var(--mut);padding:4px 0 0 56px}
+.ctl{display:flex;gap:2px}
+.ctl button{width:40px;height:44px;border:0;background:var(--soft);border-radius:10px;font-weight:700}
+.ctl button:disabled{opacity:.35}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.panel h3{font-size:21px;margin-bottom:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+pre.plan{white-space:pre-wrap;font:14px/1.5 Figtree,sans-serif;background:var(--soft);border-radius:12px;padding:12px;margin:10px 0 0;max-height:280px;overflow:auto}
+.field{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:44px;font-size:16px;margin-top:4px}
+@media(max-width:820px){.rlay{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-mi-ruta">
+ <div class="wrap sec">
+  <h2>Mi ruta</h2>
+  <p class="small">Distancias en línea recta ×1,35 y tiempos a 40 km/h: estimaciones para planificar.</p>
+  <div class="stats" style="margin-top:14px">
+   <div class="stat"><b id="sN">0</b><span>paradas</span></div>
+   <div class="stat"><b id="sK">0 km</b><span>de recorrido aprox.</span></div>
+   <div class="stat"><b id="sT">0 h</b><span>en auto + visitas</span></div>
+  </div>
+  <div class="rlay">
+   <div id="stops"></div>
+   <div class="panel">
+    <h3>Tu itinerario</h3>
+    <label class="small" for="rname">Nombre del viaje</label>
+    <input id="rname" class="field" value="Mi paseo por Cañete">
+    <pre class="plan" id="plan"></pre>
+    <div class="row">
+     <button class="btn" id="copy">Copiar itinerario</button>
+     <button class="btn alt" id="opt">Ordenar por cercanía</button>
+     <button class="btn alt" id="clr">Vaciar</button>
+    </div>
+    <a id="gmaps" class="small" style="display:inline-block;margin-top:12px;color:var(--acc);font-weight:600" target="_blank" rel="noopener">Abrir la ruta completa en Google Maps</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+.blay{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:14px;align-items:start}
+form.reg{display:grid;gap:10px}
+form.reg label{font-weight:600;font-size:14px;display:grid;gap:4px}
+form.reg input,form.reg select,form.reg textarea{border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 12px;min-height:44px;font-size:16px;font-weight:400}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ok{background:var(--soft);color:var(--acc);border-radius:12px;padding:10px 12px;font-weight:600;display:none}
+.ben{display:grid;gap:12px}
+.ben div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start}
+.ben i{width:44px;height:44px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;font-style:normal;font-family:Alegreya;font-weight:800;font-size:20px}
+.bars div{display:grid;grid-template-columns:110px minmax(0,1fr) 28px;gap:8px;align-items:center;font-size:14px;margin-top:6px}
+.bars span{height:12px;border-radius:6px;display:block}
+@media(max-width:820px){.blay{grid-template-columns:1fr}}
+</style>
+<section class="view" id="v-negocios">
+ <div class="wrap sec">
+  <h2>Suma tu negocio a la ruta</h2>
+  <p class="small">Cabañas, campings, restaurantes, guías y artesanos de Cañete, el Lanalhue y Contulmo.</p>
+  <div class="blay">
+   <div class="panel">
+    <form class="reg" id="reg">
+     <label>Nombre del negocio<input name="name" required maxlength="60"></label>
+     <div class="two">
+      <label>Categoría<select name="cat" id="rcat"></select></label>
+      <label>Tipo<input name="sub" placeholder="Ej: Cabañas, Restaurante" maxlength="40"></label>
+     </div>
+     <label>Sector<select name="zone" id="rzone"></select></label>
+     <label>Descripción y servicios<textarea name="desc" rows="3" maxlength="220" required></textarea></label>
+     <div class="two">
+      <label>Teléfono / WhatsApp<input name="tel" inputmode="tel" placeholder="+56 9 …"></label>
+      <label>Web o red social<input name="web" placeholder="minegocio.cl"></label>
+     </div>
+     <button class="btn olive">Publicar en el prototipo</button>
+     <div class="ok" id="regok" role="status"></div>
+    </form>
+   </div>
+   <div class="panel">
+    <h3>Lo que ya está en la ruta</h3>
+    <div class="bars" id="bars"></div>
+    <h3 style="margin-top:20px">Qué gana tu negocio</h3>
+    <div class="ben">
+     <div><i>1</i><p style="margin:0"><b>Visibilidad</b><br><span class="small">Apareces en Explorar, en el mapa y en las rutas que arman los visitantes.</span></p></div>
+     <div><i>2</i><p style="margin:0"><b>Contacto directo</b><br><span class="small">Llamada, WhatsApp, tu web y “Cómo llegar” a un toque.</span></p></div>
+     <div><i>3</i><p style="margin:0"><b>Todo el año</b><br><span class="small">Rutas de verano en el lago y de invierno por historia, cultura y cocina.</span></p></div>
+    </div>
+    <h3 style="margin-top:20px">Negocios agregados aquí</h3>
+    <div id="mine" class="small">Aún no agregas ninguno.</div>
+    <p class="small" style="margin-top:10px">En este prototipo los registros se guardan solo en este navegador.</p>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;max-width:580px;width:calc(100% - 24px);background:var(--card);color:var(--ink);max-height:calc(100dvh - 40px)}
+dialog::backdrop{background:rgba(8,22,14,.65)}
+.dh{height:150px;position:relative}
+.dh svg{width:100%;height:100%;display:block}
+.dh.photo{height:min(260px,40vh)}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;scrollbar-width:none}
+.gal img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start;background:var(--soft)}
+.gcount{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.6);color:#fff;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:700}
+.thumb{width:48px;height:48px;border-radius:10px;object-fit:cover;flex:none;background:var(--soft)}
+.dx{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--cream);color:#1a2a1f;font-size:22px;font-weight:700}
+.db{padding:18px 20px 20px;display:grid;gap:10px}
+.db h3{font-size:27px}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.facts div{background:var(--soft);border-radius:12px;padding:8px 10px;font-size:14px;overflow-wrap:anywhere}
+.facts b{display:block;font-size:12px;color:var(--mut);font-weight:600}
+.facts a{color:var(--acc);font-weight:600}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(20px);background:var(--forest);color:var(--cream);padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;transition:.25s;z-index:50;pointer-events:none;max-width:90vw}
+.toast.on{opacity:1;transform:translateX(-50%)}
+footer{padding:30px 16px 20px;text-align:center}
+</style>
+<dialog id="dlg"><div id="dlgc"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+<footer class="small">La Ruta Cañetina · Prototipo con datos del directorio turístico de Cañete y Lago Lanalhue. Fotos aportadas por el equipo del proyecto. Verifica horarios y disponibilidad con cada negocio.</footer>
+
+<script>
+{
+const DATA=[{"id":"lago-lanalhue","cat":"naturaleza","sub":"Naturaleza / Lago","n":"Lago Lanalhue","z":"Ruta P-60-R (Cañete - Contulmo)","d":"Lago de 31 km², aguas templadas, playas, pesca, kayak, windsurf, esquí acuático y senderos ribereños.","tel":"","web":"biobioestuyo.cl","lat":-37.88891,"lng":-73.37297,"t":120,"img":["fotos/lago-lanalhue.webp"]},{"id":"lago-lleulleu","cat":"naturaleza","sub":"Naturaleza / Lago","n":"Lago Lleulleu","z":"Sur de Cañete / Tirúa","d":"Lago de 4.300 ha, aguas cristalinas, kayak, pesca, trekking, cabalgatas y turismo mapuche.","tel":"","web":"chileestuyo.cl","lat":-38.11634,"lng":-73.37092,"t":240,"img":["fotos/lago-lleulleu.webp"]},{"id":"parque-nacional-nahuelbuta","cat":"naturaleza","sub":"Parque / Reserva","n":"Parque Nacional Nahuelbuta","z":"Cordillera de Nahuelbuta (Cañete / Angol)","d":"Bosques de araucarias milenarias, senderos de trekking, Piedra del Águila, flora y fauna nativa.","tel":"+56 9 9643 6927","web":"parquenacionalnahuelbuta.cl","lat":-37.79232,"lng":-72.99821,"t":240,"img":["fotos/parque-nacional-nahuelbuta-2.webp","fotos/parque-nacional-nahuelbuta.webp"]},{"id":"parque-ecologico-reussland","cat":"naturaleza","sub":"Parque / Reserva","n":"Parque Ecológico Reussland","z":"Estero Tromen, Cañete / Lanalhue","d":"Senderos autoguiados por bosque nativo, avistamiento de flora/fauna y fotografía.","tel":"+56 9 5659 1472","web":"","lat":-37.88341,"lng":-73.35257,"t":120,"img":["fotos/parque-ecologico-reussland.webp"]},{"id":"monumento-natural-contulmo","cat":"naturaleza","sub":"Parque / Reserva","n":"Monumento Natural Contulmo","z":"Ruta R-60-P, Contulmo / Purén","d":"82 hectáreas protegidas con senderos interpretativos, flora nativa y fauna (pudú, monito del monte).","tel":"","web":"conaf.cl","lat":-38.01259,"lng":-73.18748,"t":120,"img":["fotos/monumento-natural-contulmo.webp"]},{"id":"parque-santa-elena","cat":"naturaleza","sub":"Parque Urbano","n":"Parque Santa Elena","z":"Av. La Paz, Contulmo","d":"Senderos en zig-zag, estatuillas de fauna nativa, mirador panorámico y zona de picnic.","tel":"","web":"","lat":-38.0135,"lng":-73.229,"ap":1,"t":120,"img":["fotos/parque-santa-elena.webp"]},{"id":"museo-mapuche-de-canete-ruka-kimvn-tain-","cat":"historia","sub":"Cultura / Historia","n":"Museo Mapuche de Cañete (Ruka Kimvn Taiñ Volil)","z":"Acceso Sur, Cañete","d":"Exposición de cultura mapuche-lafkenche con más de 1.400 piezas arqueológicas y etnográficas.","tel":"(41) 261 1093","web":"museomapuchecanete.gob.cl","lat":-37.81967,"lng":-73.39417,"t":75,"img":["fotos/museo-mapuche-de-canete-ruka-kimvn-tain-.webp"]},{"id":"fuerte-tucapel","cat":"historia","sub":"Cultura / Historia","n":"Fuerte Tucapel","z":"Centro de Cañete","d":"Sitio histórico colonial y mirador sobre el valle del río Tucapel.","tel":"","web":"","lat":-37.79619,"lng":-73.40066,"t":75,"img":["fotos/fuerte-tucapel.webp"]},{"id":"turismo-aventura-monte-verde","cat":"aventura","sub":"Turismo Aventura","n":"Turismo Aventura Monte Verde","z":"Ribera Lago Lanalhue, Cañete","d":"Operador de canopy, columpio gigante, canopy en bicicleta y actividades outdoor.","tel":"+56 9 8213 0237","web":"","lat":-37.90412,"lng":-73.38435,"t":150,"img":["fotos/turismo-aventura-monte-verde.webp"]},{"id":"valle-de-elicura-y-ruka-lelbun","cat":"historia","sub":"Turismo Cultural","n":"Valle de Elicura y Ruka Lelbun","z":"Valle de Elicura, Contulmo","d":"Turismo indígena mapuche: visitas a rukas, gastronomía ancestral, artesanía y relatos.","tel":"","web":"chileestuyo.cl","lat":-38.04,"lng":-73.16,"ap":1,"t":75,"img":["fotos/valle-de-elicura-y-ruka-lelbun.webp"]},{"id":"ruta-casas-patrimoniales-y-tuneles-ferro","cat":"historia","sub":"Patrimonio","n":"Ruta Casas Patrimoniales y Túneles Ferroviarios","z":"Contulmo","d":"Recorrido por arquitectura de colonos alemanes y antiguos túneles ferroviarios de 1908 (La Huiña).","tel":"","web":"biobioestuyo.cl","lat":-38.012,"lng":-73.226,"ap":1,"t":75,"img":["fotos/ruta-casas-patrimoniales-y-tuneles-ferro.webp"]},{"id":"caviahue-koru-canete","cat":"gastro","sub":"Restaurante / Eventos","n":"Caviahue Korü Cañete","z":"Villagrán 1166, Cañete","d":"Restaurante y salón de eventos con comida regional y chilena.","tel":"+56 9 7727 1555","web":"caviahuekoru.cl","lat":-37.8025,"lng":-73.3925,"ap":1,"t":75,"img":["fotos/caviahue-koru-canete.webp"]},{"id":"estacion-lanalhue","cat":"gastro","sub":"Restaurante","n":"Estación Lanalhue","z":"Estación Lanalhue, Contulmo","d":"Gastronomía local, repostería y ambiente campestre junto al lago (abre fines de semana).","tel":"(41) 336 8981","web":"facebook.com/estacionlanalhue","lat":-37.965,"lng":-73.275,"ap":1,"t":75,"img":["fotos/estacion-lanalhue.webp"]},{"id":"piedra-del-aguila","cat":"gastro","sub":"Restaurante / Pub","n":"Piedra del Águila","z":"Villagrán 644, Cañete","d":"Restaurante con menú variado, platos típicos y carta nocturna.","tel":"+56 9 4991 7488","web":"instagram.com/piedra_del_aguila","lat":-37.8015,"lng":-73.3975,"ap":1,"t":75,"img":["fotos/piedra-del-aguila.webp"]},{"id":"restaurante-el-ronce","cat":"gastro","sub":"Restaurante / Restobar","n":"Restaurante El Ronce","z":"2 de Línea 901, Cañete","d":"Gastronomía local y atención vespertina/nocturna.","tel":"(41) 261 1152","web":"","lat":-37.8045,"lng":-73.4005,"ap":1,"t":75,"img":["fotos/restaurante-el-ronce.webp"]},{"id":"restaurante-la-gaita","cat":"gastro","sub":"Restaurante","n":"Restaurante La Gaita","z":"Tucapel 284, Cañete","d":"Comida casera y platos tradicionales chilenos.","tel":"+56 9 9571 5310","web":"","lat":-37.7995,"lng":-73.3985,"ap":1,"t":75,"img":["fotos/restaurante-la-gaita.webp"]},{"id":"restaurante-licahue","cat":"gastro","sub":"Restaurante / Hotel","n":"Restaurante Licahue","z":"Km 4 Ruta Contulmo - Cañete","d":"Gastronomía típica del sur e influencia alemana junto al lago.","tel":"+56 9 9779 7188","web":"licahue.cl","lat":-37.9796,"lng":-73.2468,"t":75,"img":["fotos/restaurante-licahue.webp"]},{"id":"club-social","cat":"gastro","sub":"Restaurante","n":"Club Social","z":"Condell 283, Cañete","d":"Restaurante con menú variado, platos típicos y carta nocturna.","tel":"+56 9 9751 6403","web":"instagram.com/club_socialcanete","lat":-37.8005,"lng":-73.3955,"ap":1,"t":75},{"id":"complejo-pehuen-lago-lanalhue","cat":"aloja","sub":"Hotel / Cabañas","n":"Complejo Pehuen Lago Lanalhue","z":"Sector La Vaina, Lago Lanalhue, Cañete","d":"Habitaciones, bungalows, piscina, restaurante, spa/jacuzzi y acceso directo a playa.","tel":"+56 9 9703 3839","web":"cabanaspehuen.cl/","lat":-37.90732,"lng":-73.35069,"t":0,"img":["fotos/complejo-pehuen-lago-lanalhue.webp"]},{"id":"hotel-y-cabanas-licahue","cat":"aloja","sub":"Hotel / Cabañas","n":"Hotel y Cabañas Licahue","z":"Km 4 Ruta Contulmo - Cañete","d":"Hotel y cabañas equipadas con vista al lago y restaurante.","tel":"+56 9 9779 7188","web":"licahue.cl","lat":-37.97983,"lng":-73.24619,"t":0,"img":["fotos/hotel-y-cabanas-licahue.webp"]},{"id":"ecolodge-lanalhue-suites-cabanas","cat":"aloja","sub":"Ecolodge / Cabañas","n":"Ecolodge Lanalhue Suites & Cabañas","z":"Ribera Lago Lanalhue, Cañete","d":"Suites y cabañas inmersas en entorno natural.","tel":"+56 9 7314 0247","web":"","lat":-37.88801,"lng":-73.34613,"t":0,"img":["fotos/ecolodge-lanalhue-suites-cabanas.webp"]},{"id":"cabanas-las-araucarias","cat":"aloja","sub":"Cabañas","n":"Cabañas Las Araucarias","z":"Sector La Vaina Km 12, Cañete","d":"5 cabañas (4 a 8 pers.), acceso al lago y venta de productos locales.","tel":"+56 9 9837 1698","web":"araucariasdellago.cl","lat":-37.91247,"lng":-73.34569,"t":0,"img":["fotos/cabanas-las-araucarias.webp"]},{"id":"cabanas-los-notros","cat":"aloja","sub":"Cabañas","n":"Cabañas Los Notros","z":"Sector La Vaina Km 12, Cañete","d":"Cabañas full equipadas, playa privada, muelle, tinajas/fogones y juegos infantiles.","tel":"+56 9 9219 8913","web":"https://web.facebook.com/p/Caba%C3%B1as-Los-Notros-Lago-Lanalhue-100053119101681/?locale=es_LA&_rdc=1&_rdr#","lat":-37.90489,"lng":-73.3509,"t":0,"img":["fotos/cabanas-los-notros.webp"]},{"id":"cabanas-los-peumos","cat":"aloja","sub":"Cabañas","n":"Cabañas Los Peumos","z":"Sector La Vaina Km 13, Cañete","d":"10 cabañas de 2 a 7 personas con entorno boscoso y acceso al lago.","tel":"+56 9 3772 2654","web":"","lat":-37.90203,"lng":-73.35431,"t":0,"img":["fotos/cabanas-los-peumos.webp"]},{"id":"cabanas-terrazas-de-lanalhue","cat":"aloja","sub":"Cabañas","n":"Cabañas Terrazas de Lanalhue","z":"Ruta P-60-R Km 9,5, Cañete","d":"4 cabañas (4 a 5 personas) con vista panorámica y senderos.","tel":"+56 9 9499 5330","web":"terrazasdelanalhue.cl","lat":-37.87973,"lng":-73.36056,"t":0,"img":["fotos/cabanas-terrazas-de-lanalhue.webp"]},{"id":"cabanas-chan-chan","cat":"aloja","sub":"Cabañas","n":"Cabañas Chan Chan","z":"Ruta P-60-R Km 46,5, Sector Chan Chan","d":"Cabañas familiares a orillas del lago Lanalhue.","tel":"+56 9 5400 5083","web":"cabanaschanchan.cl","lat":-37.92702,"lng":-73.25955,"t":0,"img":["fotos/cabanas-chan-chan.webp"]},{"id":"cabanas-playa-dorada","cat":"aloja","sub":"Cabañas","n":"Cabañas Playa Dorada","z":"La Vaina Parcela 19, Cañete","d":"Cabañas familiares (capacidad 36 pers.) con acceso a playa.","tel":"+56 9 6767 2658","web":"","lat":-37.909,"lng":-73.348,"ap":1,"t":0,"img":["fotos/cabanas-playa-dorada.webp"]},{"id":"cabanas-las-quilas","cat":"aloja","sub":"Cabañas","n":"Cabañas Las Quilas","z":"Sector Las Quilas Parcela 4, Lanalhue","d":"Cabañas equipadas, quincho, kayak y acceso al lago.","tel":"+56 9 9789 243","web":"","lat":-37.92,"lng":-73.335,"ap":1,"t":0,"img":["fotos/cabanas-las-quilas.webp"]},{"id":"cabanas-el-refugio-canete","cat":"aloja","sub":"Cabañas","n":"Cabañas El Refugio Cañete","z":"Tucapel Bajo, Ruta P-610, Cañete","d":"3 cabañas equipadas para 4 personas en entorno rural.","tel":"+56 9 7216 5676","web":"https://www.instagram.com/cabanaselrefugiocanete/","lat":-37.79,"lng":-73.38,"ap":1,"t":0,"img":["fotos/cabanas-el-refugio-canete.webp"]},{"id":"camping-lanalhue","cat":"aloja","sub":"Camping","n":"Camping Lanalhue","z":"Ribera Norte Lago Lanalhue, Cañete","d":"Sitios de camping abiertos todo el año con acceso al lago.","tel":"+56 9 6634 1140","web":"","lat":-37.885,"lng":-73.345,"ap":1,"t":0},{"id":"camping-playa-blanca","cat":"aloja","sub":"Camping","n":"Camping Playa Blanca","z":"Lago Lanalhue, Contulmo","d":"Amplia zona de camping frente a playa de arena blanca.","tel":"+56 9 4061 4126","web":"","lat":-37.94576,"lng":-73.25453,"t":0},{"id":"camping-los-castores","cat":"aloja","sub":"Camping","n":"Camping Los Castores","z":"Lago Lanalhue, Contulmo","d":"Sitios arbolados, zona de picnic y acceso directo al lago.","tel":"+56 9 8260 6140","web":"","lat":-37.94758,"lng":-73.25662,"t":0},{"id":"camping-don-pascual","cat":"aloja","sub":"Camping","n":"Camping Don Pascual","z":"Lago Lanalhue, Contulmo","d":"Camping familiar a orillas del lago Lanalhue.","tel":"","web":"","lat":-37.95268,"lng":-73.25743,"t":0},{"id":"camping-playa-murre","cat":"aloja","sub":"Camping","n":"Camping Playa Murre","z":"Lago Lanalhue, Contulmo","d":"Sitios de camping con acceso a playa.","tel":"","web":"","lat":-37.95339,"lng":-73.2565,"t":0},{"id":"camping-puerto-cisne","cat":"aloja","sub":"Camping","n":"Camping Puerto Cisne","z":"Sector Puerto Cisne, Contulmo","d":"Sitios de camping en sector tranquilo del lago.","tel":"+56 9 4402 8261","web":"","lat":-37.962,"lng":-73.258,"ap":1,"t":0},{"id":"bordelago-centro-turistico-lago-lanalhue","cat":"aventura","sub":"Centro Turístico","n":"BORDELAGO - Centro Turístico Lago Lanalhue","z":"Sector Licahue, Contulmo","d":"Centro turístico integral con alojamiento, quinchos, embarcaderos y actividades náuticas.","tel":"+56 9 9817 2136","web":"turismobordelago.cl","lat":-37.982,"lng":-73.243,"ap":1,"t":150},{"id":"turismo-rural-los-arrayanes","cat":"aventura","sub":"Agroturismo / Aventura","n":"Turismo Rural Los Arrayanes","z":"Lencanboldo Parcela 11, Cañete","d":"Agroturismo, cabañas, pesca, senderismo, eventos y quincho.","tel":"","web":"@turismorural.losarrayanes","lat":-37.87,"lng":-73.37,"ap":1,"t":150},{"id":"complejo-agroturismo-lencanboldo-parcela","cat":"aventura","sub":"Ecoturismo / Aventura","n":"Complejo Agroturismo Lencanboldo (Parcela 12)","z":"Lencanboldo Parcela 12, Cañete","d":"Cabalgatas, senderismo, sandboard, kayak, equinoterapia, navegación y rutas 4x4.","tel":"","web":"cañeteturistico.cl","lat":-37.872,"lng":-73.374,"ap":1,"t":150},{"id":"wenu-mapu","cat":"aventura","sub":"Centro Recreacional","n":"Wenu Mapu","z":"Peleco s/n, Cañete","d":"Centro turístico recreacional, piscinas, cabañas y eventos.","tel":"+56 9 8610 1304","web":"facebook.com/cabwenu.mapu","lat":-37.84,"lng":-73.42,"ap":1,"t":150,"img":["fotos/wenu-mapu.webp"]},{"id":"nutria-park-agua-de-la-nutria","cat":"aventura","sub":"Parque Recreacional","n":"Nutria Park (Agua de la Nutria)","z":"Cañete / Lago Lanalhue","d":"Parque acuático con piscinas, toboganes, canopy, sauna, tinajas y caminatas.","tel":"","web":"turismovirtualchile.cl","lat":-37.895,"lng":-73.36,"ap":1,"t":150,"img":["fotos/nutria-park-agua-de-la-nutria.webp"]},{"id":"turismo-elicura","cat":"aventura","sub":"Turismo Indígena","n":"Turismo Elicura","z":"Valle de Elicura, Contulmo","d":"Operador de experiencias culturales mapuche, gastronomía y alojamiento en el valle.","tel":"","web":"sernatur.cl","lat":-38.045,"lng":-73.155,"ap":1,"t":150,"img":["fotos/turismo-elicura.webp"]}];
+const CATS=[
+ {id:'naturaleza',n:'Naturaleza',d:'Lagos y parques',c:'#2f6b3f',ic:'<path d="M12 21V8"/><path d="M5 9c3-1 5-3 7-6 2 3 4 5 7 6M6 13c3-1 4-2 6-4 2 2 3 3 6 4"/>'},
+ {id:'historia',n:'Historia y cultura',d:'Mapuche y patrimonio',c:'#7b4a24',ic:'<path d="M3 20h18M5 20v-6a7 7 0 0 1 14 0v6M10 20v-4h4v4M12 7V4"/>'},
+ {id:'gastro',n:'Gastronomía',d:'Cocina local',c:'#a6492a',ic:'<path d="M7 3v8a2 2 0 0 0 4 0V3M9 11v10M17 3c-2 0-3 2-3 6h3v12"/>'},
+ {id:'aloja',n:'Alojamiento',d:'Cabañas y camping',c:'#3d7192',ic:'<path d="M3 20h18M5 20l7-14 7 14M10 20l2-5 2 5"/>'},
+ {id:'aventura',n:'Turismo y aventura',d:'Operadores y parques',c:'#6b7a22',ic:'<path d="M4 15c4 2 12 2 16 0M7 15l3-9 7 4"/><circle cx="17" cy="6" r="2"/>'}
+];
+const C=Object.fromEntries(CATS.map(c=>[c.id,c]));
+const ROUTES=[
+ {n:'Un día en Cañete',d:'Historia mapuche y sabores',c:'#7b4a24',s:['fuerte-tucapel','museo-mapuche-de-canete-ruka-kimvn-tain-','restaurante-la-gaita','parque-ecologico-reussland']},
+ {n:'Fin de semana en el Lanalhue',d:'Lago, canopy y cabaña',c:'#3d7192',s:['cabanas-los-notros','turismo-aventura-monte-verde','nutria-park-agua-de-la-nutria','restaurante-licahue','camping-playa-blanca']},
+ {n:'De Cañete a Contulmo',d:'Bordeando el lago',c:'#2f6b3f',s:['museo-mapuche-de-canete-ruka-kimvn-tain-','lago-lanalhue','restaurante-licahue','ruta-casas-patrimoniales-y-tuneles-ferro','monumento-natural-contulmo','valle-de-elicura-y-ruka-lelbun']}
+];
+const FEAT=['lago-lanalhue','museo-mapuche-de-canete-ruka-kimvn-tain-','parque-nacional-nahuelbuta','turismo-aventura-monte-verde','complejo-pehuen-lago-lanalhue','estacion-lanalhue'];
+const ZONES={'Cañete centro':[-37.801,-73.397],'La Vaina / ribera norte del Lanalhue':[-37.905,-73.35],'Licahue / ribera sur del Lanalhue':[-37.975,-73.25],'Contulmo':[-38.012,-73.228],'Valle de Elicura':[-38.04,-73.16],'Lago Lleulleu':[-38.11,-73.37]};
+const store={get(k,d){try{const v=localStorage.getItem('rc2_'+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem('rc2_'+k,JSON.stringify(v))}catch(e){}}};
+let mine=store.get('mine',[]),favs=new Set(store.get('favs',[])),route=store.get('route',[]);
+const all=()=>DATA.concat(mine);
+const byId=id=>all().find(p=>p.id===id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=s=>document.querySelector(s);
+const km=(a,b)=>{const R=6371,r=Math.PI/180,dl=(b.lat-a.lat)*r,dg=(b.lng-a.lng)*r,x=Math.sin(dl/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(x))*1.35};
+const ORI={lat:-37.8013,lng:-73.3970};
+const dur=t=>t<60?t+' min':Math.floor(t/60)+' h'+(t%60?' '+t%60+' min':'');
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(t._);t._=setTimeout(()=>t.classList.remove('on'),1800)};
+const heart='<svg viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>';
+function webUrl(w){if(!w)return'';w=w.trim();if(w.startsWith('@'))return'https://instagram.com/'+w.slice(1);if(/^https?:\/\//.test(w))return w;if(/^[\w.-]+\.[a-zñ]{2,}/i.test(w))return'https://'+w;return''}
+function webLabel(w){return w.startsWith('http')?w.replace(/^https?:\/\/(www\.|web\.)?/,'').split(/[/?#]/)[0]:w}
+function waUrl(t){const d=(t||'').replace(/\D/g,'');return /^569\d{8}$/.test(d)?'https://wa.me/'+d:''}
+
+function art(p,h){
+ const c=C[p.cat].c,seed=[...p.id].reduce((a,ch)=>a+ch.charCodeAt(0),0),m=seed%40;
+ const tree=(x,s)=>`<g transform="translate(${x} ${110-60*s}) scale(${s})" fill="#173322"><rect x="-2" y="10" width="4" height="50"/><path d="M-22 14q22-10 44 0M-18 6q18-9 36 0M-13-2q13-8 26 0M-8-9q8-6 16 0" stroke="#173322" stroke-width="5" fill="none" stroke-linecap="round"/></g>`;
+ const scenes={
+  naturaleza:`<path d="M0 ${62+m/4}L70 ${36+m/5}L140 58L220 ${30+m/6}L300 60V110H0z" fill="#2c5a3a"/><path d="M0 80C90 72 200 76 300 74V110H0z" fill="#4f86a8"/><path d="M40 94h50M160 100h70" stroke="#cfe3ee" stroke-width="3" stroke-linecap="round"/>${tree(70+m,1)}`,
+  gastro:`<ellipse cx="150" cy="80" rx="70" ry="18" fill="#f3ead3"/><ellipse cx="150" cy="76" rx="48" ry="11" fill="#e0b04a"/><circle cx="135" cy="73" r="6" fill="#7b2e1c"/><circle cx="160" cy="75" r="5" fill="#2f6b3f"/><path d="M60 40c5-10 0-16 5-24M80 44c5-10 0-16 5-24" stroke="#f3ead3" stroke-width="3" fill="none" opacity=".6"/>`,
+  historia:`<path d="M0 92h300v18H0z" fill="#3a2412"/><path d="M95 92c0-40 25-56 55-56s55 16 55 56z" fill="#c9a46a"/><path d="M95 92c0-40 25-56 55-56s55 16 55 56" stroke="#5b3518" stroke-width="3" fill="none"/><path d="M110 70q40-10 80 0M103 82q47-10 94 0" stroke="#8a6232" stroke-width="2" fill="none"/><rect x="140" y="70" width="20" height="22" fill="#2a1a0c"/><path d="M150 36c-2-8 4-12 0-20" stroke="#ddd" stroke-width="3" fill="none" opacity=".6"/>`,
+  aloja:`<path d="M0 90h300v20H0z" fill="#2c5a3a"/><path d="M100 90V62l40-26 40 26v28z" fill="#c9a46a"/><path d="M92 64l48-32 48 32" stroke="#5b3518" stroke-width="6" fill="none"/><rect x="130" y="68" width="20" height="22" fill="#5b3518"/>${tree(230,.9)}${tree(45,.7)}`,
+  aventura:`<path d="M0 70C90 62 200 66 300 64V110H0z" fill="#4f86a8"/><path d="M20 20L280 50" stroke="#f3ead3" stroke-width="2"/><path d="M${150+m} 37l0 14" stroke="#f3ead3" stroke-width="2"/><circle cx="${150+m}" cy="56" r="5" fill="#e0b04a"/><path d="M110 76c20 6 60 6 80 0l-8 8h-64z" fill="#a6492a"/>`
+ };
+ return `<svg viewBox="0 0 300 110" preserveAspectRatio="xMidYMid slice" style="height:${h}px" aria-hidden="true"><rect width="300" height="110" fill="${c}"/><circle cx="${200-m}" cy="26" r="13" fill="#e0b04a" opacity=".9"/>${scenes[p.cat]}</svg>`;
+}
+const LOGOS=['piedra-del-aguila'];
+const pic=(p,i)=>p.img&&p.img[i]?`<img src="${esc(p.img[i])}" alt="${esc(p.n)}" loading="lazy"${LOGOS.includes(p.id)?' class="logo-img"':''}>`:'';
+function card(p){
+ return `<article class="place"><div class="ph">${pic(p,0)||art(p,110)}<span class="tag">${esc(p.sub||C[p.cat].n)}</span><button class="fav" data-fav="${esc(p.id)}" aria-pressed="${favs.has(p.id)}" aria-label="Guardar ${esc(p.n)} en favoritos">${heart}</button></div>
+ <button class="open" data-open="${esc(p.id)}"><div class="in"><h3>${esc(p.n)}</h3><div class="meta">${esc(p.z)}</div><div class="meta">${km(ORI,p).toFixed(1).replace('.',',')} km de la plaza${p.t?' · '+dur(p.t):''}</div>${p.own?'<div class="ex">Agregado por ti</div>':''}</div></button></article>`;
+}
+
+/* Inicio */
+const cnt=c=>all().filter(p=>p.cat===c).length;
+function renderTop(){
+ $('#nums').innerHTML=[[all().length,'lugares'],[cnt('aloja'),'alojamientos'],[cnt('gastro'),'restaurantes'],[cnt('naturaleza')+cnt('historia'),'atractivos']].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('');
+ $('#cats').innerHTML=CATS.map(c=>`<button class="cat" data-gocat="${c.id}"><i style="background:${c.c}"><svg viewBox="0 0 24 24">${c.ic}</svg></i>${c.n}<span>${cnt(c.id)} · ${c.d}</span></button>`).join('');
+ const mx=Math.max(...CATS.map(c=>cnt(c.id)));
+ $('#bars').innerHTML=CATS.map(c=>`<div><span style="background:none;height:auto">${c.n}</span><span style="width:${cnt(c.id)/mx*100}%;background:${c.c}"></span><b>${cnt(c.id)}</b></div>`).join('');
+}
+$('#routes').innerHTML=ROUTES.map((r,i)=>{const ps=r.s.map(byId).filter(Boolean);let k=0;for(let j=1;j<ps.length;j++)k+=km(ps[j-1],ps[j]);return `<div class="rcard"><div class="band" style="background:${r.c}"><b>${r.n}</b>${r.d} · ${ps.length} paradas · ${Math.round(k)} km</div><div class="body"><ol>${ps.map(p=>`<li>${esc(p.n)}</li>`).join('')}</ol><button class="btn" data-loadroute="${i}">Usar esta ruta</button></div></div>`}).join('');
+const renderFeat=()=>{$('#feat').innerHTML=FEAT.map(byId).filter(Boolean).map(card).join('')};
+
+/* Explorar */
+let ecat='all',onlyFav=false;
+$('#ebar').innerHTML=[{id:'all',n:'Todo'}].concat(CATS).map(c=>`<button class="chip" data-ecat="${c.id}" aria-pressed="${c.id==='all'}">${c.n}</button>`).join('');
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function renderExplore(){
+ const q=norm($('#eq').value.trim()),s=$('#esort').value,order=CATS.map(c=>c.id);
+ let L=all().filter(p=>(ecat==='all'||p.cat===ecat)&&(!onlyFav||favs.has(p.id))&&(!q||norm([p.n,p.d,p.z,p.sub,C[p.cat].n].join(' ')).includes(q)));
+ L.sort(s==='az'?(a,b)=>a.n.localeCompare(b.n,'es'):s==='cat'?(a,b)=>order.indexOf(a.cat)-order.indexOf(b.cat)||a.n.localeCompare(b.n,'es'):(a,b)=>km(ORI,a)-km(ORI,b));
+ $('#ecount').textContent=`${L.length} lugar${L.length===1?'':'es'}`;
+ $('#elist').innerHTML=L.length?L.map(card).join(''):'<div class="empty">No encontramos lugares con ese filtro. Prueba con otra palabra o categoría.</div>';
+}
+$('#eq').addEventListener('input',renderExplore);$('#esort').addEventListener('change',renderExplore);
+$('#onlyfav').addEventListener('click',e=>{onlyFav=!onlyFav;e.currentTarget.setAttribute('aria-pressed',onlyFav);renderExplore()});
+
+/* Mapa */
+const VIEWSM=[{id:'lago',n:'Lago Lanalhue',b:[-37.865,-38.03,-73.40,-73.19]},{id:'zona',n:'Toda la zona',b:[-37.755,-38.15,-73.46,-72.95]},{id:'canete',n:'Cañete centro',b:[-37.782,-37.83,-73.43,-73.365]}];
+let mcat='all',msel=null,mview='lago';
+$('#zbar').innerHTML=VIEWSM.map(v=>`<button class="chip" data-mview="${v.id}" aria-pressed="${v.id===mview}">${v.n}</button>`).join('');
+$('#mbar').innerHTML=[{id:'all',n:'Todo'}].concat(CATS).map(c=>`<button class="chip" data-mcat="${c.id}" aria-pressed="${c.id==='all'}">${c.n}</button>`).join('');
+const LAKE=[[-37.884,-73.372],[-37.886,-73.355],[-37.890,-73.340],[-37.900,-73.315],[-37.915,-73.290],[-37.925,-73.268],[-37.940,-73.262],[-37.955,-73.262],[-37.970,-73.252],[-37.985,-73.242],[-38.000,-73.230],[-38.006,-73.236],[-37.995,-73.250],[-37.978,-73.262],[-37.960,-73.276],[-37.940,-73.292],[-37.925,-73.312],[-37.912,-73.335],[-37.903,-73.352],[-37.895,-73.368],[-37.888,-73.378]];
+const LLEU=[[-38.085,-73.385],[-38.095,-73.355],[-38.115,-73.345],[-38.14,-73.33],[-38.17,-73.33],[-38.18,-73.35],[-38.16,-73.37],[-38.13,-73.375],[-38.11,-73.39],[-38.095,-73.40]];
+const ROADS=[[[-37.8013,-73.397],[-37.82,-73.394],[-37.86,-73.385],[-37.90,-73.37],[-37.915,-73.345],[-37.93,-73.32],[-37.95,-73.295],[-37.97,-73.272],[-37.985,-73.252],[-38.012,-73.228],[-38.013,-73.187],[-38.03,-73.10],[-38.05,-72.95]],[[-37.8013,-73.397],[-37.86,-73.415],[-37.95,-73.41],[-38.05,-73.40],[-38.12,-73.40]],[[-37.8013,-73.397],[-37.795,-73.30],[-37.79,-73.15],[-37.79,-72.95]]];
+function renderMap(){
+ const v=VIEWSM.find(x=>x.id===mview).b,[a0,a1,g0,g1]=v,W=400,H=Math.round(W*(a0-a1)/((g1-g0)*0.789));
+ const X=g=>((g-g0)/(g1-g0)*W).toFixed(1),Y=a=>((a-a0)/(a1-a0)*H).toFixed(1),P=L=>L.map(([a,g])=>X(g)+','+Y(a)).join(' ');
+ const ins=p=>p.lat<=a0+.002&&p.lat>=a1-.002&&p.lng>=g0-.002&&p.lng<=g1+.002;
+ const ps=all().filter(p=>(mcat==='all'||p.cat===mcat)&&ins(p));
+ const rt=route.map(byId).filter(Boolean);
+ const lab=(t,a,g,s=13)=>`<text x="${X(g)}" y="${Y(a)}" font-size="${s}" font-weight="800" text-anchor="middle" font-family="Alegreya,Georgia,serif" style="fill:light-dark(#1a2a1f,#eee6d0);paint-order:stroke;stroke:light-dark(#e8e6cf,#10241a);stroke-width:4px">${t}</text>`;
+ const svg=$('#map');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.innerHTML=`<rect width="${W}" height="${H}" style="fill:light-dark(#e8e6cf,#10241a)"/>
+ <polygon points="${P([[-37.70,-73.22],[-37.90,-73.20],[-38.05,-73.16],[-38.25,-73.12],[-38.25,-72.80],[-37.70,-72.80]])}" fill="#2f6b3f" opacity=".16"/>
+ ${ROADS.map(r=>`<polyline points="${P(r)}" fill="none" stroke="#b39a6a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" opacity=".75"/>`).join('')}
+ <polygon points="${P(LAKE)}" fill="#6a9fbe" stroke="#3d7192" stroke-width="1.5"/>
+ <polygon points="${P(LLEU)}" fill="#6a9fbe" stroke="#3d7192" stroke-width="1.5"/>
+ ${mview!=='canete'?lab('Lago Lanalhue',-37.935,-73.30,mview==='zona'?10:13)+lab('Cañete',-37.789,-73.40)+lab('Contulmo',-38.028,-73.228):lab('Cañete centro',-37.788,-73.40)}
+ ${mview==='zona'?lab('Lago Lleulleu',-38.07,-73.36,10)+lab('Cordillera de Nahuelbuta',-37.86,-73.08,11):''}
+ ${rt.length>1?`<polyline points="${P(rt.map(p=>[p.lat,p.lng]))}" fill="none" stroke="#e0b04a" stroke-width="3" stroke-dasharray="7 5"/>`:''}
+ ${ps.map(p=>{const i=route.indexOf(p.id);return `<g class="pin${msel===p.id?' sel':''}" data-pin="${esc(p.id)}" tabindex="0" role="button" aria-label="${esc(p.n)}"><circle cx="${X(p.lng)}" cy="${Y(p.lat)}" r="${i>=0?10:8}" fill="${C[p.cat].c}" stroke="#fff" stroke-width="2"/>${i>=0?`<text x="${X(p.lng)}" y="${(+Y(p.lat)+4).toFixed(1)}" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" pointer-events="none">${i+1}</text>`:''}</g>`}).join('')}
+ <text x="10" y="${H-10}" font-size="10" style="fill:light-dark(#5a6656,#aab39c)">Esquema aproximado · línea dorada = tu ruta</text>`;
+ const out=all().filter(p=>(mcat==='all'||p.cat===mcat)&&!ins(p)).length;
+ $('#mlist').innerHTML=ps.sort((a,b)=>b.lat-a.lat).map(p=>`<button class="mitem${msel===p.id?' sel':''}" data-open="${esc(p.id)}" data-hl="${esc(p.id)}">${p.img?`<img class="thumb" src="${esc(p.img[0])}" alt="" loading="lazy">`:`<span class="dot" style="background:${C[p.cat].c}"></span>`}<span style="flex:1"><b>${esc(p.n)}</b><span>${esc(p.sub||C[p.cat].n)} · ${km(ORI,p).toFixed(1).replace('.',',')} km</span></span></button>`).join('')+(out?`<p class="small">${out} lugar${out>1?'es':''} fuera de esta vista. <button class="chip" data-mview="zona" style="min-height:36px;padding:4px 10px">Ver toda la zona</button></p>`:'');
+}
+
+/* Ruta */
+function renderRoute(){
+ route=route.filter(id=>byId(id));store.set('route',route);
+ const ps=route.map(byId);let k=0,vis=0;const legs=[];
+ ps.forEach((p,i)=>{vis+=p.t||0;if(i){const d=km(ps[i-1],p);k+=d;legs.push(d)}});
+ const tot=k/40*60+vis;
+ $('#sN').textContent=ps.length;$('#sK').textContent=Math.round(k)+' km';$('#sT').textContent=dur(Math.round(tot/15)*15)||'0 h';
+ $('#rbadge').textContent=ps.length||'';
+ $('#stops').innerHTML=ps.length?ps.map((p,i)=>`${i?`<div class="leg">↓ ${legs[i-1].toFixed(1).replace('.',',')} km · ~${Math.max(1,Math.round(legs[i-1]/40*60))} min en auto</div>`:''}<div class="stop"><span class="n">${i+1}</span><button class="open" data-open="${esc(p.id)}"><b>${esc(p.n)}</b><span>${esc(p.sub||C[p.cat].n)}${p.t?` · visita ${dur(p.t)}`:''}</span></button><span class="ctl"><button data-mv="${i}" data-dir="-1" aria-label="Subir" ${i?'':'disabled'}>↑</button><button data-mv="${i}" data-dir="1" aria-label="Bajar" ${i<ps.length-1?'':'disabled'}>↓</button><button data-rm="${esc(p.id)}" aria-label="Quitar">✕</button></span></div>`).join(''):'<div class="empty">Tu ruta está vacía. Agrega lugares desde Explorar o el Mapa, o carga una ruta sugerida en Inicio.</div>';
+ const name=$('#rname').value||'Mi ruta';
+ $('#plan').textContent=ps.length?`${name}\n${ps.length} paradas · ${Math.round(k)} km aprox. · ${(tot/60).toFixed(1).replace('.',',')} h\n\n`+ps.map((p,i)=>`${i+1}. ${p.n} – ${p.z}${p.tel?'\n   Tel: '+p.tel:''}${i<legs.length?`\n   ↓ ${legs[i].toFixed(1).replace('.',',')} km`:''}`).join('\n')+'\n\nArmado con La Ruta Cañetina':'Agrega paradas para ver tu itinerario.';
+ const g=$('#gmaps');
+ if(ps.length){const pts=ps.map(p=>p.lat+','+p.lng);g.href=ps.length===1?`https://www.google.com/maps/search/?api=1&query=${pts[0]}`:`https://www.google.com/maps/dir/?api=1&origin=${pts[0]}&destination=${pts.at(-1)}${pts.length>2?'&waypoints='+pts.slice(1,-1).join('|'):''}`;g.style.display='inline-block'}else g.style.display='none';
+}
+function addRoute(id){if(!route.includes(id)){route.push(id);renderRoute();toast('Agregado a Mi ruta');renderMap()}else toast('Ya está en tu ruta')}
+$('#rname').addEventListener('input',renderRoute);
+$('#clr').addEventListener('click',()=>{if(!route.length)return;route=[];renderRoute();renderMap();toast('Ruta vaciada')});
+$('#opt').addEventListener('click',()=>{if(route.length<3)return;const ps=route.map(byId);const out=[ps.shift()];while(ps.length){const l=out.at(-1);ps.sort((a,b)=>km(l,a)-km(l,b));out.push(ps.shift())}route=out.map(p=>p.id);renderRoute();renderMap();toast('Ordenada por cercanía')});
+$('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#plan').textContent);toast('Itinerario copiado')}catch(e){const r=document.createRange();r.selectNodeContents($('#plan'));const s=getSelection();s.removeAllRanges();s.addRange(r);toast('Selecciónalo y cópialo')}});
+
+/* Negocios */
+$('#rcat').innerHTML=CATS.map(c=>`<option value="${c.id}">${c.n}</option>`).join('');
+$('#rzone').innerHTML=Object.keys(ZONES).map(z=>`<option>${z}</option>`).join('');
+function renderMine(){$('#mine').innerHTML=mine.length?mine.map(m=>`<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)"><button class="open" data-open="${esc(m.id)}" style="color:var(--ink)"><span><b>${esc(m.n)}</b> · ${C[m.cat].n}</span></button><button class="chip" data-del="${esc(m.id)}" style="min-height:36px;padding:4px 10px">Quitar</button></div>`).join(''):'Aún no agregas ninguno.'}
+$('#reg').addEventListener('submit',e=>{
+ e.preventDefault();const f=new FormData(e.target),zn=f.get('zone'),z=ZONES[zn],cat=f.get('cat');
+ const p={id:'u'+Date.now(),own:1,ap:1,cat,sub:f.get('sub').trim()||C[cat].n,n:f.get('name').trim(),z:zn,d:f.get('desc').trim(),tel:f.get('tel').trim(),web:f.get('web').trim(),t:cat==='aloja'?0:90,lat:+(z[0]+(Math.random()-.5)*.01).toFixed(5),lng:+(z[1]+(Math.random()-.5)*.01).toFixed(5)};
+ mine.push(p);store.set('mine',mine);e.target.reset();const ok=$('#regok');ok.textContent=`“${p.n}” ya aparece en Explorar y en el mapa.`;ok.style.display='block';renderMine();refresh();
+});
+
+/* Detalle */
+const dlg=$('#dlg');
+function openP(id){
+ const p=byId(id);if(!p)return;
+ const inR=route.includes(id),w=webUrl(p.web),wa=waUrl(p.tel),d=km(ORI,p);
+ $('#dlgc').innerHTML=`<div class="dh${p.img?' photo':''}">${p.img?`<div class="gal">${p.img.map((u,i)=>`<img src="${esc(u)}" alt="${esc(p.n)}, foto ${i+1}"${LOGOS.includes(p.id)?' class="logo-img"':''}>`).join('')}</div>${p.img.length>1?`<span class="gcount">${p.img.length} fotos · desliza</span>`:''}`:art(p,150)}<button class="dx" id="dx" aria-label="Cerrar">×</button></div><div class="db"><span class="small">${C[p.cat].n} · ${esc(p.sub)}${p.own?' · agregado por ti':''}</span><h3>${esc(p.n)}</h3><p style="margin:0">${esc(p.d)}</p>
+ <div class="facts"><div style="grid-column:1/-1"><b>Sector</b>${esc(p.z)}</div><div><b>Desde la plaza de Cañete</b>${d.toFixed(1).replace('.',',')} km · ~${Math.max(1,Math.round(d/40*60))} min</div><div><b>Tiempo sugerido</b>${p.t?dur(p.t):'Estadía'}</div>
+ <div><b>Teléfono</b>${p.tel?`<a href="tel:${esc(p.tel.replace(/[^\d+]/g,''))}">${esc(p.tel)}</a>`:'Sin teléfono registrado'}</div><div><b>Web / redes</b>${w?`<a href="${esc(w)}" target="_blank" rel="noopener">${esc(webLabel(p.web))}</a>`:p.web?esc(p.web):'No registrada'}</div>
+ ${p.ap?'<div style="grid-column:1/-1" class="small">Ubicación aproximada según el sector; confírmala antes de viajar.</div>':''}</div>
+ <div class="row"><button class="btn" id="dadd" ${inR?'disabled style="opacity:.6"':''}>${inR?'Ya está en tu ruta':'Agregar a Mi ruta'}</button><button class="btn alt" id="dfav">${favs.has(id)?'Quitar de favoritos':'Guardar en favoritos'}</button>${wa?`<a class="btn olive" target="_blank" rel="noopener" href="${wa}">WhatsApp</a>`:''}<a class="btn alt" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${p.lat},${p.lng}">Cómo llegar</a></div></div>`;
+ $('#dx').onclick=()=>dlg.close();
+ $('#dadd').onclick=()=>{addRoute(id);openP(id)};
+ $('#dfav').onclick=()=>{toggleFav(id);openP(id)};
+ if(!dlg.open)dlg.showModal();
+}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+function toggleFav(id){favs.has(id)?favs.delete(id):favs.add(id);store.set('favs',[...favs]);toast(favs.has(id)?'Guardado en favoritos':'Quitado de favoritos');renderFeat();renderExplore()}
+
+/* Eventos */
+function syncChips(sel,k,v){document.querySelectorAll(sel+' .chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset[k]===v))}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-fav],[data-open],[data-gocat],[data-loadroute],[data-ecat],[data-mcat],[data-mview],[data-pin],[data-mv],[data-rm],[data-del]');if(!t)return;
+ const D=t.dataset;
+ if(D.fav){e.stopPropagation();toggleFav(D.fav)}
+ else if(D.pin){msel=D.pin;renderMap();openP(D.pin)}
+ else if(D.open){if(D.hl){msel=D.hl;renderMap()}openP(D.open)}
+ else if(D.gocat){ecat=D.gocat;syncChips('#ebar','ecat',ecat);location.hash='explorar'}
+ else if(D.loadroute){const r=ROUTES[+D.loadroute];route=r.s.filter(byId);$('#rname').value=r.n;renderRoute();renderMap();location.hash='mi-ruta';toast('Ruta cargada')}
+ else if(D.ecat){ecat=D.ecat;syncChips('#ebar','ecat',ecat);renderExplore()}
+ else if(D.mcat){mcat=D.mcat;syncChips('#mbar','mcat',mcat);renderMap()}
+ else if(D.mview){mview=D.mview;syncChips('#zbar','mview',mview);renderMap()}
+ else if(D.mv){const i=+D.mv,j=i+ +D.dir;[route[i],route[j]]=[route[j],route[i]];renderRoute();renderMap()}
+ else if(D.rm){route=route.filter(x=>x!==D.rm);renderRoute();renderMap();toast('Parada quitada')}
+ else if(D.del){mine=mine.filter(m=>m.id!==D.del);store.set('mine',mine);favs.delete(D.del);renderMine();refresh()}
+});
+document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-pin]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();msel=g.dataset.pin;renderMap();openP(g.dataset.pin)}});
+$('#sform').addEventListener('submit',e=>{e.preventDefault();$('#eq').value=$('#q').value;ecat='all';syncChips('#ebar','ecat','all');location.hash='explorar';renderExplore()});
+function refresh(){renderTop();renderFeat();renderExplore();renderMap();renderRoute()}
+
+/* Navegación */
+const VIEWS=['inicio','explorar','mapa','mi-ruta','negocios'];
+function go(){
+ const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'inicio';
+ VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));
+ document.querySelectorAll('nav.tabs a').forEach(a=>{if(a.getAttribute('href')==='#'+v)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(v==='explorar')renderExplore();
+ if(dlg.open)dlg.close();
+}
+addEventListener('hashchange',()=>{go();if(location.hash)document.querySelector('main').scrollIntoView({block:'start'})});
+renderMine();refresh();go();
+}
+</script>
+</body>
+</html>
